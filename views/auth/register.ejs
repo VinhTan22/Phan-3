@@ -1,0 +1,18 @@
+<%- include('../partials/header') %>
+
+<h2>Đăng ký</h2>
+<% if (typeof error !== 'undefined') { %>
+  <p style="color:red;"><%= error %></p>
+<% } %>
+
+<form method="POST" action="/auth/register">
+  <input type="text" name="username" placeholder="Tên đăng nhập" required><br>
+  <input type="password" name="password" placeholder="Mật khẩu" required><br>
+  <input type="email" name="email" placeholder="Email"><br>
+  <input type="text" name="phone" placeholder="SĐT"><br>
+  <button type="submit">Đăng ký</button>
+</form>
+
+<a href="/auth/login">Đã có tài khoản? Đăng nhập</a>
+
+<%- include('../partials/footer') %>

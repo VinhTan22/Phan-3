@@ -16,7 +16,7 @@ exports.apiList = async (req, res) => {
 // Form thêm mới
 exports.newForm = async (req, res) => {
   const suppliers = await Supplier.find();
-  res.render("products/api", { suppliers });
+  res.render("products/new", { suppliers });   // ✅ đổi từ "api" thành "new"
 };
 
 // Lưu SP mới
@@ -39,7 +39,7 @@ exports.apiCreate = async (req, res) => {
 exports.editForm = async (req, res) => {
   const product = await Product.findById(req.params.id);
   const suppliers = await Supplier.find();
-  res.render("products/api", { product, suppliers });
+  res.render("products/edit", { product, suppliers });   // ✅ đổi từ "api" thành "edit"
 };
 
 // Cập nhật SP

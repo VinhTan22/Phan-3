@@ -14,7 +14,7 @@ exports.apiList = async (req, res) => {
 
 // Form thêm NCC
 exports.newForm = (req, res) => {
-  res.render("suppliers/api");
+  res.render("suppliers/new");   // ✅ đổi từ "suppliers/api" → "suppliers/new"
 };
 
 // Lưu NCC mới
@@ -36,7 +36,7 @@ exports.apiCreate = async (req, res) => {
 // Form sửa
 exports.editForm = async (req, res) => {
   const supplier = await Supplier.findById(req.params.id);
-  res.render("suppliers/api", { supplier });
+  res.render("suppliers/edit", { supplier });   // ✅ đổi từ "suppliers/api" → "suppliers/edit"
 };
 
 // Cập nhật NCC
